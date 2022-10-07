@@ -1,7 +1,15 @@
 *** This was written a while back when in school.  It contains some cheeky writing but it conveys some important ideas defining the concept of abstraction - important in the document, An Examination of A.I. ‘s Future Uses (a document in this wiki) - and concepts relating to knowledge that will both be important to further development in the groundwork for creativity in A.I. ***
 
+
+###
+(Begin archived section)
+
+
+###
 Infinity and Knowledge: Using Infinity To Further Elaborate on Defining Knowledge.
 
+
+###
 I would like to start this random musing with a confession. I am not a philosopher trained, educated or skilled in any manner. I couldn't tell you if Neitzche's Kernel would produce an oak tree, weeping fig or coffee bean tree. I also couldn't tell you if John Rawls' veil of ignorance should match the carpet or the drapes and I certainly couldn't tell you if there is any tax liability for winning Pascal's Wager. But, let me get to the point, eventually.
 It has been said that those lost in thought are so because the thought process is new to them. But it's better to start late than never, so here goes...
 
@@ -71,4 +79,7 @@ I would like to thank the one person that made it reading this far. You are eith
 
 
 ### 
-***apologize in advance for typos and grammatical errors. I hope I got the point across***
+*** apologize in advance for typos and grammatical errors. I hope I got the point across ***
+
+###
+(End archived section)
