@@ -1,4 +1,4 @@
-*** This was written a while back when in school.  It contains some cheeky writing but it conveys some important ideas defining the concept of abstraction that is important in the document, An Examination of A.I. ‘s Future Uses (a document in this wiki), and will be important to some further development in the groundwork on A.I. ***
+*** This was written a while back when in school.  It contains some cheeky writing but it conveys some important ideas defining the concept of abstraction that is important in the document, An Examination of A.I. ‘s Future Uses (a document in this wiki), and will be important to some further development in the groundwork of creativity in A.I. ***
 
 Infinity and Knowledge: Using Infinity To Further Elaborate on Defining Knowledge.
 
