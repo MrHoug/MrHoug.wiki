@@ -31,3 +31,5 @@ Also, if biology researches could figure out how altruism formed naturally in na
 There is also another practical side of an Ai on a quantum computer with a trillion q-bits or so and that is the Ai could share information to humanity to tackle various engineering, biology and a number of other challenges facing humanity.  Such an Ai could perform many helpful and other beneficial actions and services to humanity.  
 
 Perhaps the purpose of this writing then is to give a possible big picture glimpse into where technology with Ai with quantum computers may lay, and possible benefits and downfalls of such a future.  Also, perhaps somewhere in this writing are ideas of what research might be beneficial and potential outcomes of certain scenarios.
+
+
